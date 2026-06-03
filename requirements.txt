@@ -1,0 +1,8 @@
+streamlit
+openai==0.28
+python-docx
+pdfplumber
+python-pptx
+pdfminer.six
+Pillow
+pypdfium2
