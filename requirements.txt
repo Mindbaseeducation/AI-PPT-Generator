@@ -6,3 +6,4 @@ python-pptx
 pdfminer.six
 Pillow
 pypdfium2
+starlette<1.4
